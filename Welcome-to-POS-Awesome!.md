@@ -14,7 +14,9 @@ POS Awesome List view
 * Understanding the POS Profile 
 * Customer Management in POS Awesome 
 * Making Sales in POS Awesome
-* Sales Returns in POS Awesome 
+* Returns, Credit Sales and Cash backs in POS Awesome
+* Batch and Serial Nos Management in POS Awesome
+* Using Scales in POS Awesome 
 * Promotions in POS Awesome 
 * End of Shift in POS Awesome 
 
