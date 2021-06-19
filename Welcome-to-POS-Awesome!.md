@@ -9,7 +9,7 @@ POS Awesome Image view
 ![List View](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/listview.PNG)
 POS Awesome List view
 
-**## Contents**
+**Contents**
 * Overview of the POS Awesome Shopping Cart Page
 * Understanding the POS Profile 
 * Customer Management in POS Awesome 
