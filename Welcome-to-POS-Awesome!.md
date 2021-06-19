@@ -9,4 +9,12 @@ POS Awesome Image view
 ![List View](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/listview.PNG)
 POS Awesome List view
 
+**## Contents**
+* Overview of the POS Awesome Shopping Cart Page
+* Understanding the POS Profile 
+* Customer Management in POS Awesome 
+* Making Sales in POS Awesome
+* Sales Returns in POS Awesome 
+* Promotions in POS Awesome 
+* End of Shift in POS Awesome 
 
