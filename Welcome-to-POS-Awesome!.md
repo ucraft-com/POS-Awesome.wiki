@@ -10,7 +10,7 @@ POS Awesome Image view
 POS Awesome List view
 
 **Contents**
-* Overview of the Shopping Cart
+* [Overview of the Shopping Cart](https://github.com/yrestom/POS-Awesome/wiki/Shopping-Cart)
 * Understanding the POS Profile 
 * Customer Management in POS Awesome 
 * Making Sales in POS Awesome
