@@ -11,12 +11,12 @@ POS Awesome List view
 
 **Contents**
 * [Overview of the Shopping Cart](https://github.com/yrestom/POS-Awesome/wiki/Shopping-Cart)
-* Understanding the POS Profile 
-* Customer Management in POS Awesome 
-* Making Sales in POS Awesome
-* Returns, Credit Sales and Cash backs in POS Awesome
-* Batch and Serial Nos Management in POS Awesome
-* Using Scales in POS Awesome 
-* Promotions in POS Awesome 
-* End of Shift in POS Awesome 
+* [Understanding the POS Profile](https://github.com/yrestom/POS-Awesome/wiki/Understanding-POS-Profile) 
+* [Customer Management](https://github.com/yrestom/POS-Awesome/wiki/Customer-Management) 
+* [Making Sales](https://github.com/yrestom/POS-Awesome/wiki/Making-Sales)
+* [Returns, Credit Sales and Cash backs](https://github.com/yrestom/POS-Awesome/wiki/Returns,-Credit-Sales-and-Cash-Backs)
+* [Batch and Serial Nos Management](https://github.com/yrestom/POS-Awesome/wiki/Batch-and-Serial-Nos-Management)
+* [Using Scales ](https://github.com/yrestom/POS-Awesome/wiki/Using-Scales)
+* [Promotions and Offers](https://github.com/yrestom/POS-Awesome/wiki/Promotions-and-Offers)
+* [End of Shift in POS Awesome ](https://github.com/yrestom/POS-Awesome/wiki/End-of-Shift-Day)
 
