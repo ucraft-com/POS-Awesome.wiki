@@ -1,5 +1,3 @@
-> > Welcome to POS-Awesome!
-
 POS Awesome is a feature rich Point of Solution designed to be used with ERPNext.
 It is developed taking into consideration the needs of several retail sectors as well as the shortcomings of existing Point of Sale Solutions.
 
