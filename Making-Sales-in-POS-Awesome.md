@@ -20,7 +20,7 @@ As a Cashier you have two view options when using POS Awesome. The List view and
 
 The above is the List View, it simply shows a listing of the products/items and gives more data at a glance about each item.
 
-You can  change from one view to the other by simply clicking on the preferred view on the link shown below 
+You can  change from one view to the other by clicking on the preferred view on the link shown below 
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/changeview.PNG)
 
@@ -29,7 +29,7 @@ The Image/card view is shown below
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/pos%201.PNG)
 
 In this PoS view you can make sales to existing customers or to a new customer.
-To make sales to an existing customer simply search for the customer’s name/phone number or email in the customer box shown below 
+To make sales to an existing customer search for the customer’s name/phone number or email in the customer box shown below 
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/customer%20search.PNG)
  
@@ -39,13 +39,13 @@ To make sales to a new customer you must click on the + sign beside the customer
 
 Click on submit when done
 
-Note that at any point in time you can view or change the customer details by clicking on the customer icon besides the customer name.
+Note that at any point in time you can view or change the customer details by clicking on the customer icon besides the customer name as shown below.
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/Customer%20icon.PNG)
 
 The same Pop-up box comes up and you can view customer details as well as make updates where necessary. Any changes made (phone number, name etc) is immediately updated in the customer master.
 
-**### Scanning/Searching/Picking Items into the Shopping Cart**
+**Scanning/Searching/Picking Items into the Shopping Cart**
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/search.PNG)
 
@@ -65,21 +65,19 @@ You can remove the item totally from the cart by clicking on the trash icon
 
 **Taking Payment**
 
-Once you are done the next thing is to take payment from the customer, you do this by clicking on the blue “PAY” button to your lower right.
+Once you are done adding items to the cart, the next thing is to take payment from the customer, you do this by clicking on the blue “PAY” button to your lower right.
 
 Once you click on the blue pay button the left-hand side of the PoS page changed to a payment page as shown below
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/payment.PNG)
 
-You can make payment with multiple payment options, simply key in the amount require in each payment field.
+You can make payment with multiple payment options, simply key in the amount required in each payment field.
 
-You can also quickly pay in one payment mode by clicking on the blue button corresponding to the desired payment mode.
+You can also quickly pay using one payment mode by clicking on the blue button corresponding to the desired payment mode.
 
-When you are done click on “Submit Payments” to complete the transaction and print out.
+When done click on “Submit Payments” to complete the transaction and print out.
 
-If you however want to continue and add more items to the cart, click on back
-
-
+If you however want to continue and add more items to the cart, click on back.
 
 
 
