@@ -20,6 +20,8 @@ The above is the List View, it simply shows a listing of the products/items and 
 
 You can  change from one view to the other by simply clicking on the preferred view on the link shown below 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/changeview.PNG)
+The Image/card view is shown below 
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/pos%201.PNG)
 
 
 
