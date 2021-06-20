@@ -17,9 +17,13 @@ To access the POS Profile list, go to: Home > POS Awesome > POS Profile
 
 Click on "Add POS Profile".
 
-**First Section of the POS Profile Page **
+**First Section of the POS Profile Page**
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/profile1.PNG)
+
+Choose a name, default source warehouse, company and country for the profile. You can also choose a default customer (this comes up automatically at PoS and is usually the walk-in customer or guest customer)
+
+**Second Section**
 
 
 
