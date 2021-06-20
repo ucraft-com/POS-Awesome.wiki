@@ -75,9 +75,9 @@ You can make payment with multiple payment options, simply key in the amount req
 
 You can also quickly pay using one payment mode by clicking on the blue button corresponding to the desired payment mode.
 
-When done click on “Submit Payments” to complete the transaction and print out.
+When done click on “SUBMIT PAYMENTS” to complete the transaction and print out.
 
-If you however want to continue and add more items to the cart, click on back.
+If you however want to continue and add more items to the cart, click on "BACK".
 
 
 
