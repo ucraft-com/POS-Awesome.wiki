@@ -1,4 +1,4 @@
-The Point of Sale in CloudERP is designed to satisfy the needs of a wide variety of retail verticals. 
+POS Awesome is designed to satisfy the needs of a wide variety of retail verticals. 
 To access the Point of Sale feature, go to the POS Awesome Module  as shown below
  
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/starting.PNG)
