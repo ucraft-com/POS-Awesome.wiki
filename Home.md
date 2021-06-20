@@ -12,10 +12,8 @@ POS Awesome Image view
 POS Awesome List view
 
 **Contents**
-* [Overview of the Shopping Cart](https://github.com/yrestom/POS-Awesome/wiki/Shopping-Cart)
+* [Making Sales in POS Awesome](https://github.com/yrestom/POS-Awesome/wiki/Making-Sales-in-POS-Awesome)
 * [Understanding the POS Profile](https://github.com/yrestom/POS-Awesome/wiki/Understanding-POS-Profile) 
-* [Customer Management](https://github.com/yrestom/POS-Awesome/wiki/Customer-Management) 
-* [Making Sales](https://github.com/yrestom/POS-Awesome/wiki/Making-Sales)
 * [Returns, Credit Sales and Cash backs](https://github.com/yrestom/POS-Awesome/wiki/Returns,-Credit-Sales-and-Cash-Backs)
 * [Batch and Serial Nos Management](https://github.com/yrestom/POS-Awesome/wiki/Batch-and-Serial-Nos-Management)
 * [Using Scales ](https://github.com/yrestom/POS-Awesome/wiki/Using-Scales)
