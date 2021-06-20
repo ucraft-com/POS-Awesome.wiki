@@ -6,6 +6,8 @@ A retail organisation can create multiple profiles based on the following
 * **User rights allocation** - The profile governs the rights of the user, this rights cover things like ability to give discounts, credit sales, allow returns etc
 * **Currency** - If a retail business is located in different countries with different currencies, the profile will determine the operational currency when the cashier logs in.
 
-
+**Note the following**
+* A user can be assigned to one or more PoS Profiles, if the user has the rights she can change the PoS profile when she opens the PoS page.
+* Multiple users can be assigned to one profile
 
 
