@@ -10,7 +10,7 @@ This Wiki lays out in detail all the features of POS Awesome.
 
 POS Awesome List view
 
-**Contents**
+**CONTENTS**
 * [Making Sales in POS Awesome](https://github.com/yrestom/POS-Awesome/wiki/Making-Sales-in-POS-Awesome)
 * [Understanding the POS Profile](https://github.com/yrestom/POS-Awesome/wiki/Understanding-POS-Profile) 
 * [Returns, Credit Sales and Cash backs](https://github.com/yrestom/POS-Awesome/wiki/Returns,-Credit-Sales-and-Cash-Backs)
