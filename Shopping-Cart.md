@@ -70,10 +70,13 @@ Once you are done the next thing is to take payment from the customer, you do th
 Once you click on the blue pay button the left-hand side of the PoS page changed to a payment page as shown below
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/payment.PNG)
+
 You can make payment with multiple payment options, simply key in the amount require in each payment field.
+
 You can also quickly pay in one payment mode by clicking on the blue button corresponding to the desired payment mode.
-If you have the permission, you can sale on credit by clicking on the “Is credit Sale” button.
+
 When you are done click on “Submit Payments” to complete the transaction and print out.
+
 If you however want to continue and add more items to the cart, click on back
 
 
