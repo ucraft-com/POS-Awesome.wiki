@@ -9,5 +9,13 @@ A retail organisation can create multiple profiles based on the following
 **Note the following**
 * A user can be assigned to one or more PoS Profiles, if the user has the rights she can change the PoS profile when she opens the PoS page.
 * Multiple users can be assigned to one profile
+* POS Awesome uses the default ERPNext PoS Profile
+
+**Creating a POS Profile**
+To access the POS Profile list, go to: Home > POS Awesome > POS Profile
+
+
+
+
 
 
