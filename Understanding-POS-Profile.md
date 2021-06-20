@@ -25,7 +25,7 @@ Choose a name, default source warehouse, company and country for the profile. Yo
 
 **Second Section**
 
-
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/profile2.PNG)
 
 
 
