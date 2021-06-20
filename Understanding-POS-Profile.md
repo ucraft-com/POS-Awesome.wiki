@@ -1,10 +1,10 @@
 The POS Profile is the document that determines what a cashier can and cannot do at the point of sale.
 
 A retail organisation can create multiple profiles based on the following 
-* No of Companies - In a multi company retail organsiation, each company will need to have at least one profile as profiles determine which company and cost center the transactions will default to.
-* No of retail Locations - each retail location will have a different profile as profiles determine which warehouse will be the source warehouse for items sold.
-* User rights allocation - The profile governs the rights of the user, this rights cover things like ability to give discounts, credit sales, allow returns etc
-* Currency - If a retail business is located in different countries with different currencies, the profile will determine the operational currency when the cashier logs in.
+* **No of Companies** - In a multi company retail organsiation, each company will need to have at least one profile as profiles determine which company and cost center the transactions will default to.
+* **No of retail Locations** - each retail location will have a different profile as profiles determine which warehouse will be the source warehouse for items sold.
+* **User rights allocation** - The profile governs the rights of the user, this rights cover things like ability to give discounts, credit sales, allow returns etc
+* **Currency** - If a retail business is located in different countries with different currencies, the profile will determine the operational currency when the cashier logs in.
 
 
 
