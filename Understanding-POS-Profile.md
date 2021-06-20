@@ -12,7 +12,17 @@ A retail organisation can create multiple profiles based on the following
 * POS Awesome uses the default ERPNext PoS Profile
 
 **Creating a POS Profile**
+
 To access the POS Profile list, go to: Home > POS Awesome > POS Profile
+
+Click on "Add POS Profile".
+
+First Section of the POS Profile Page 
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/profile1.PNG)
+
+
+
+
 
 
 
