@@ -21,4 +21,5 @@ POS Awesome List view
 * [Using Scales ](https://github.com/yrestom/POS-Awesome/wiki/Using-Scales)
 * [Promotions and Offers](https://github.com/yrestom/POS-Awesome/wiki/Promotions-and-Offers)
 * [End of Shift in POS Awesome ](https://github.com/yrestom/POS-Awesome/wiki/End-of-Shift-Day)
+* [Loyalty Management](https://github.com/yrestom/POS-Awesome/wiki)
 
