@@ -46,12 +46,19 @@ Choose a name, default source warehouse, company and country for the profile. Yo
 
 * **Allow Submission in background job -** If this is checked the system will send completed invoices to the printer before actually submitting the invoice. This is designed to make point of sale transactions faster in case of speed issues with invoice submission.
 * **Use Browser Local Storage -** This is another means of improving the speed at Point of Sale. If checked the system will load item and customer database in the browser storage and this will make search faster, this may be especially useful in case of slow networks.
-* **Search by Serial number -**
+* **Search by Serial number -** Check this box if you want the cashier to be able to search for products using the Item serial number. This is useful for items with Serial numbers and especially fast if the serial number is also in barcode format. The item is automatically called up and the serial number keyed in. Note that if the cashier is selling more than one unit of the same item with different serial numbers, all serial numbers will be on the same item line.
+
+**APPLICABLE FOR USERS**
  
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/users.PNG)
 
+In this section/table you can list all the users who will be assigned this profile. As stated above a user can be assigned more than one profile. One of this profiles MUST be designated the default profile for the user and this is achieved by checking the "Default" check box above.
 
+**PAYMENT METHODS**
 
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/PAYMENT%20METHODS.PNG)
 
+In this section/table the acceptable payment methods are assigned to this profile
 
 
 
