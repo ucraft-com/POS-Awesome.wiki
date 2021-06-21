@@ -41,9 +41,12 @@ Choose a name, default source warehouse, company and country for the profile. Yo
 * **Allow user to edit Additional Discount -** Check this box if you want to give the cashier the ability to apply extra/global discount on the transaction.
 * **Max Discount Percentage Allowed -** If you give the cashier the right to give discounts, you can use this field to limit the quantum of discounts the cashier can give. Leave blank if you do not want to set a limit to this right.
 * **Scale Barcode Start with -** PoS Awesome is scale ready for sale of weighted items. To be effective the system needs to be able to identify barcodes that belongs to weighted items. You can set the beginning barcode numbers of scale/weighted items here. It is best not to use more than four digits. Once this is set all scanned items beginning with the stated digits will be seen as weighted items and the system will extract the weight from the barcode digits.
+
+**POS AWESOME Advance Settings**
+
 * **Allow Submission in background job -** If this is checked the system will send completed invoices to the printer before actually submitting the invoice. This is designed to make point of sale transactions faster in case of speed issues with invoice submission.
 * **Use Browser Local Storage -** This is another means of improving the speed at Point of Sale. If checked the system will load item and customer database in the browser storage and this will make search faster, this may be especially useful in case of slow networks.
-* **Search by Serial number - **
+* **Search by Serial number -**
  
 
 
