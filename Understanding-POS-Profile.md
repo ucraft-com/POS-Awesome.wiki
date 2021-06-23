@@ -28,7 +28,7 @@ Choose a name, default source warehouse, company and country for the profile. Yo
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/profile2.PNG)
 
 * **Allow User to Edit Item Discount -** Check this box if you want users assigned this profile to be able to give discounts on an item by item basis
-* **Display Items in Stock -** Check this box if you only want items with available quantity in the chosen warehouse to be displayed and available for sales. If checked any item with zero or negative on hand quantity will not show up in the item list, it will also not come up when scanned.
+* **Display Items in Stock -** Check this box if you want the cashier to be able to see on hand qty for items. On hand qty will be that of the default warehouse
 * **Allow Partial Payment -** If this box is checked Cashiers will be able to receive part payment from customers. If not checked the cashier will need to receive the complete invoice amount before she can submit the transaction.
 * **Allow Return -** If checked the cashier will be able to do a return transaction
 * **Apply Customer Discount -** POS Awesome makes it possible for you to give individual customers discounts. Go to the Customer master and key in the customer discount in the "Discount %" field. To ensure that this discount is applied at point of sale, the "Apply Customer Discount" must be checked in the cashiers' POS Profile. If not checked the discount will not be applied.
