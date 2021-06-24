@@ -23,6 +23,7 @@ Click on "Add POS Profile".
 
 Choose a name, default source warehouse, company and country for the profile. You can also choose a default customer (this comes up automatically at PoS and is usually the walk-in customer or guest customer)
 
+
 **Second Section**
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/new%20advanced%20awesome%20settings.PNG)
@@ -45,11 +46,13 @@ Choose a name, default source warehouse, company and country for the profile. Yo
 * **Show Template Items** - This will be checked if the organisation uses Variants and want to be able to use the Template to access the variants. Learn more about this [HERE](https://github.com/yrestom/POS-Awesome/wiki/Using-Variants-and-Templates)
 * **Hide Variants** - If this is checked, the variant items will not show at POS, only the template will show. Cashier will be able to access the variants by clicking on the template and choosing the relevant attribute options. Learn more about this [Here](https://github.com/yrestom/POS-Awesome/wiki/Using-Variants-and-Templates)
 
+
 **POS AWESOME Advance Settings**
 
 * **Allow Submission in background job -** If this is checked the system will send completed invoices to the printer before actually submitting the invoice. This is designed to make point of sale transactions faster in case of speed issues with invoice submission.
 * **Use Browser Local Storage -** This is another means of improving the speed at Point of Sale. If checked the system will load item and customer database in the browser storage and this will make search faster, this may be especially useful in case of slow networks.
 * **Search by Serial number -** Check this box if you want the cashier to be able to search for products using the Item serial number. This is useful for items with Serial numbers and especially fast if the serial number is also in barcode format. The item is automatically called up and the serial number keyed in. Note that if the cashier is selling more than one unit of the same item with different serial numbers, all serial numbers will be on the same item line.
+
 
 **APPLICABLE FOR USERS**
  
@@ -57,11 +60,13 @@ Choose a name, default source warehouse, company and country for the profile. Yo
 
 In this section/table you can list all the users who will be assigned this profile. As stated above a user can be assigned more than one profile. One of this profiles MUST be designated the default profile for the user and this is achieved by checking the "Default" check box above.
 
+
 **PAYMENT METHODS**
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/PAYMENT%20METHODS.PNG)
 
-In this section/table the acceptable Mode of Payments are assigned to this profile. One of this will have to be chosen as the default mode of payment
+In this section/table the acceptable Mode of Payments are assigned to this profile. One of this will have to be chosen as the default mode of payment.
+
 
 **CONFIGURATION AND FILTERS**
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/CONFIG%20AND%20FILTERS.PNG)
