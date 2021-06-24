@@ -25,7 +25,7 @@ Choose a name, default source warehouse, company and country for the profile. Yo
 
 **Second Section**
 
-![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/profile2.PNG)
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/new%20advanced%20awesome%20settings.PNG)
 
 * **Allow User to Edit Item Discount -** Check this box if you want users assigned this profile to be able to give discounts on an item by item basis
 * **Hide unavailable Items -** Check this box if you do not want items with zero or negative on hand quantities to be displayed at POS. If checked only items with positive on hand quantities will be available for sales at Point of Sale
@@ -41,6 +41,9 @@ Choose a name, default source warehouse, company and country for the profile. Yo
 * **Allow user to edit Additional Discount -** Check this box if you want to give the cashier the ability to apply extra/global discount on the transaction.
 * **Max Discount Percentage Allowed -** If you give the cashier the right to give discounts, you can use this field to limit the quantum of discounts the cashier can give. Leave blank if you do not want to set a limit to this right.
 * **Scale Barcode Start with -** PoS Awesome is scale ready for sale of weighted items. To be effective the system needs to be able to identify barcodes that belongs to weighted items. You can set the beginning barcode numbers of scale/weighted items here. It is best not to use more than four digits. Once this is set all scanned items beginning with the stated digits will be seen as weighted items and the system will extract the weight from the barcode digits.
+* **Allow Create Sales Orders** - This will be checked if you want the cashiers to be able to have the option to create sales orders at Point of Sales. This will be used in situations where customers can pay for items at POS and pick them up later. The Sales invoice generated will not have "update stock" checked and a Sales Order will be created to enable the organisation follow up on the order to completion
+* **Show Template Items** - This will be checked if the organisation uses Variants and want to be able to use the Template to access the variants. Learn **more about this [https://github.com/yrestom/POS-Awesome/wiki/Using-Variants-and-Templates](HERE)**
+* **Hide Variants** - If this is checked, the variant items will not show at POS, only the template will show. Cashier will be able to access the variants by clicking on the template and choosing the relevant attribute options. Learn more about this [https://github.com/yrestom/POS-Awesome/wiki/Using-Variants-and-Templates](HERE)
 
 **POS AWESOME Advance Settings**
 
