@@ -49,9 +49,13 @@ Note that you can chose to use either quantity or amount as the qualification. Y
 
 This is the section where the actual reward is determined
 It can either be applied on Item Group or a specific item. Make this choice in the "Apply type" box, you can choose either Item Group or Item Code. 
+
 You can also choose which particular Item Group or Item Code in in the "Item Group" Box
-There is also an option to apply this on the cheapest item by checking the "Replace Cheapest Item" Box. If this box is checked, then whatever reward (free, discount etc) will be applied on the cheapest item. This is optional
+
+There is also an option to apply this on the cheapest item by checking the "Replace Cheapest Item" Box. If this box is checked, then whatever reward (free, discount etc) will be applied on the cheapest item. This is optional.
+
 In the "Item rate should be less than" box, you can restrict whatever reward to items whose prices are lower than the value in the box. This is to prevent expensive items from been used in the reward. This is optional.
+
 
 **Given Quantity** - here you key in the quantity of the reward. For example in a Buy 2 Get 1 free offer you will key in 1 in this box. This can also be buy 3 get 2 free.
 
