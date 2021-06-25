@@ -66,13 +66,11 @@ In the "Item rate should be less than" box, you can restrict whatever reward to 
 
 
 ***
-
-ththth
-
+USING POS OFFER AT Point of Sale
 
 ***
 
-jjjj
+
 
 
 
