@@ -62,8 +62,17 @@ In the "Item rate should be less than" box, you can restrict whatever reward to 
 **Price Discount Scheme** - in this section you choose the Discount type and rate. The options are 
 * Rate - if you choose rate you can input the rate for the product that will be giving, key in zero if the item will be free
 * Discount Percentage - if you choose discount percentage you are choosing to give a discount on the reward product, for example Buy 3 get 4th one at half price 
-* Discount amount - in this case you are selling the reward item at a specific price, eg buy 2 get the 3rd one for 
+* Discount amount - in this case you are selling the reward item at a specific price, eg buy 2 get the 3rd one for $5
 
+
+***
+
+ththth
+
+
+***
+
+jjjj
 
 
 
