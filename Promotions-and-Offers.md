@@ -89,9 +89,12 @@ Cashier can check the "Applied" button to give the customer the promo reward.
 
 If the reward requires choosing from a group of items the cashier can scroll down in the "Give item" field and choose the reward. In the example above the offer is to give the cheapest one away for free thus the item is automatically chosen.
 
+
 **Notes**
 * If the cashier removes items from the cart after the reward has been applied, and the cart quantity falls below the qualification quantity,  the reward is automatically removed.
 * If you want the reward to auto apply without any manual action by the cashier, check the "Auto Apply" box when creating the POS Offer at the backend
+* Multiple offers can run at the same time.
+* In the Shopping cart reward items are identified by a check in the "is Offer" column. This makes it easy for the cashier to identify offer items in the cart
 
 
 
