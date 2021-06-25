@@ -1,1 +1,67 @@
-PO
+POS Awesome has an inbuilt promotions and offers module that is independent of the ERPNext Pricing rules. To use this feature (called POS Offers) you must ignore the inbuilt ERPNext Pricing rule by checking the "Ignore Pricing Rule" box in POS Profile
+
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/CONFIGIRATION.PNG)
+
+You can access the POS Offers from the POS Awesome Module or by searching for it in the magic search box.
+
+There are two sections when creating a new POS Profile. The Qualifying section and the reward section 
+
+**QUALIFYING SECTION **
+
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/qualifying%20section.PNG)
+
+You give the offer/promo a name, this name will be visible at Point of sale to the cashier
+You can also give the promo a description. This description will also be visible to the cashier at Point of Sale
+In the Qualifying Transaction/Item field you can choose the nature of the qualifying item or transaction.
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/qualigying%20options.png)
+Item Code - this means the customer will buy certain quantities of a particular item to qualify. If you choose this option you will have to choose the particular item in the "Apply rule on item code" box
+Item Group - this means the customer will buy certain quantities of items from a group of items. If you choose this option you will have to choose the particular item group in the "Apply Rule on Item group" Box
+Brand - this means the customer will buy certain quantities of items from a particular brand. If you choose this option you will have to choose the particular brand in the "Apply Rule on Brand" Box
+Transaction - This means the qualification will be based on the total value of items purchased, regardless of the types of items.
+
+The next option is the Promo Type - Once a Customer has qualified what type of reward is she getting?
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/options2.png)
+
+* **Item Price** - This means that the customer will get a specified discount once she qualifies or the product rate for all the items bought will be a flat rate
+* **Give Product** - This means that the customer will get a product, either for free, at a discount or at a certain price once she qualifies. This can be a specified item or from a group of products
+* **Grand Total** - This means that the customer will get a discount percentage on the grand total once she qualifies
+* **Loyalty Point** - This means that the customer gets extra loyalty points once she qualifies, this is only valid when a loyalty program is in place and running.
+
+**Validity Period** - The promo can have a start and end date. The end date can be left blank for an open ended promo.
+
+**Auto Apply** - Check this box if you want the promo to be automatically applied once the customer qualifies. Note that this option will not be available if the reward has to be chosen from a group of products.
+
+**POS Profile** - You can restrict this promo to a particular profile. if left blank all POS Profile will be able to apply this promo
+
+**Warehouse** - You can restrict this promo to a particular warehouse. If left blank all warehouses will be able to apply this promo.
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/QUANTITYCONDITIONS.PNG)
+
+Min Quantity - this is the minimum quantity of the qualifying item(s) that must be bought
+Max Quantity - this is the maximum quantity of the qualifying item(s0 that must be bought
+Min Amount - This is the minimum value of the grand total of the invoice for qualification 
+MAx Amount - this is the maximum value of the grand total of the invoice for qualification 
+
+Note that you can chose to use either quantity or amount as the qualification. You can also choose to use both (eg buy any 3 items and qualify so long as the total value is at least USD200)
+
+**REWARD SECTION**
+
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/rewatrd.PNG)
+
+This is the section where the actual reward is determined
+It can either be applied on Item Group or a specific item. Make this choice in the "Apply type" box, you can choose either Item Group or Item Code. 
+You can also choose which particular Item Group or Item Code in in the "Item Group" Box
+There is also an option to apply this on the cheapest item by checking the "Replace Cheapest Item" Box. If this box is checked, then whatever reward (free, discount etc) will be applied on the cheapest item. This is optional
+In the "Item rate should be less than" box, you can restrict whatever reward to items whose prices are lower than the value in the box. This is to prevent expensive items from been used in the reward. This is optional.
+
+**Given Quantity** - here you key in the quantity of the reward. For example in a Buy 2 Get 1 free offer you will key in 1 in this box. This can also be buy 3 get 2 free.
+
+**Price Discount Scheme** - in this section you choose the Discount type and rate. The options are 
+* Rate - if you choose rate you can input the rate for the product that will be giving, key in zero if the item will be free
+* Discount Percentage - if you choose discount percentage you are choosing to give a discount on the reward product, for example Buy 3 get 4th one at half price 
+* Discount amount - in this case you are selling the reward item at a specific price, eg buy 2 get the 3rd one for 
+
+
+
+
+
+
