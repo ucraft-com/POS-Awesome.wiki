@@ -1,4 +1,4 @@
-POS Awesome has an inbuilt promotions and offers module that is independent of the ERPNext Pricing rules. To use this feature (called POS Offers) you must ignore the inbuilt ERPNext Pricing rule by checking the "Ignore Pricing Rule" box in POS Profile
+POS Awesome has an inbuilt promotions and offers module that is independent of ERPNext's "Pricing Rules". To use this feature (called POS Offers) you must ignore the inbuilt ERPNext Pricing Rule by checking the "Ignore Pricing Rule" box in POS Profile
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/CONFIGIRATION.PNG)
 
@@ -6,9 +6,9 @@ You can access the POS Offers from the POS Awesome Module or by searching for it
 
 There are two sections when creating a new POS Profile. The Qualifying section and the reward section 
 
-**QUALIFYING SECTION **
+**QUALIFYING SECTION**
 
-![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/qualifying%20section.PNG)
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/replace.PNG)
 
 You give the offer/promo a name, this name will be visible at Point of sale to the cashier
 You can also give the promo a description. This description will also be visible to the cashier at Point of Sale
