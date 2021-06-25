@@ -66,9 +66,36 @@ In the "Item rate should be less than" box, you can restrict whatever reward to 
 
 
 ***
-USING POS OFFER AT Point of Sale
-
+**USING POS OFFER AT Point of Sale**
 ***
+
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/PROMOS.PNG)
+
+Once the promo/offer as been properly set up, the effect at point of sale is almost all automatic.
+
+Once a customer qualifies for an offer a pop message "New Offer Available" comes up to alert the cashier.
+
+At the bottom of the item page the status of the offers is shown. In the image above it says 1 Offer is available and none has been applied. This scenario is applicable where the "Auto apply" is not checked for the offer, this means we expect the cashier to apply the offer. This is optional.
+
+To apply the offer the cashier clicks on the offer status label  ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/label.PNG)
+
+This opens up the POS Offer section on the POS as shown below
+
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/inside%20pos%20offers.PNG)
+
+This shows all the offers available to the customer in this transaction.
+
+Cashier can check the "Applied" button to give the customer the promo reward.
+
+If the reward requires choosing from a group of items the cashier can scroll down in the "Give item" field and choose the reward. In the example above the offer is to give the cheapest one away for free thus the item is automatically chosen.
+
+**Notes**
+* If the cashier removes items from the cart after the reward has been applied, and the cart quantity falls below the qualification quantity,  the reward is automatically removed.
+* If you want the reward to auto apply without any manual action by the cashier, check the "Auto Apply" box when creating the POS Offer at the backend
+
+
+
+
 
 
 
