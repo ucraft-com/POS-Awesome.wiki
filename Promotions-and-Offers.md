@@ -2,6 +2,11 @@ POS Awesome has an inbuilt promotions and offers module that is independent of E
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/CONFIGIRATION.PNG)
 
+You can use the POS Offer to run multiple types of promotions from the point of sale, some examples of these are
+* Buy X get Y free (either of one type of item or from a group of items or buy from a group of items and get X free from another group
+* Buy X get Y% discount off Z
+* Buy Total Invoice of $X and get y% discount
+
 You can access the POS Offers from the POS Awesome Module or by searching for it in the magic search box.
 
 There are two sections when creating a new POS Profile. The Qualifying section and the reward section 
