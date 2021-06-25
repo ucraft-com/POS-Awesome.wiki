@@ -6,6 +6,9 @@ You can access the POS Offers from the POS Awesome Module or by searching for it
 
 There are two sections when creating a new POS Profile. The Qualifying section and the reward section 
 
+
+***
+
 **QUALIFYING SECTION**
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/replace.PNG)
@@ -43,6 +46,9 @@ The next option is the **Promo Type** - Once a Customer has qualified what type 
 * **Max Amount** - this is the maximum value of the grand total of the invoice for qualification 
 
 Note that you can chose to use either quantity or amount as the qualification. You can also choose to use both (eg buy any 3 items and qualify so long as the total value is at least USD200)
+
+***
+
 
 **REWARD SECTION**
 
@@ -89,6 +95,9 @@ This section will show all the offers available to the customer in the invoice.
 Cashier can check the "Applied" button to give the customer the promo reward.
 
 If the reward requires choosing from a group of items the cashier can scroll down in the "Give item" field and choose the reward. In the example above the offer is to give the cheapest one away for free thus the item is automatically chosen and cannot be changed
+
+
+***
 
 
 **Notes**
