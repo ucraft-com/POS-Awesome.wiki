@@ -1,4 +1,4 @@
-**# RETURNS**
+# RETURNS
 
 To make a return transaction the cashier simply clicks the blue "Return" button at the bottom right side
 
