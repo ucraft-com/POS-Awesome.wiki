@@ -11,7 +11,7 @@ When the cashier picks a type of cake she will be confronted with the following 
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/cake.PNG)
 
-Cashier picks the flavour and size and is left with the exact cake size. She can then drop this into the Shopping cart
+Cashier picks the flavour and size and is left with the exact cake. She can then drop this into the Shopping cart
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/cakes%202.PNG)
 
