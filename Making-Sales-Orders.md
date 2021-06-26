@@ -12,7 +12,7 @@ Once this is checked a field is displayed at POS where the cashier can choose if
 
 If the cashier wants to place an order she changes the invoice to order.
 
-The Cashier is also giving the option to add a delivery date and delivery notes either for each item as shown below 
+The Cashier is also giving the option to add a delivery date and delivery notes either for item as shown below 
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/delivery%20date.PNG)
 
