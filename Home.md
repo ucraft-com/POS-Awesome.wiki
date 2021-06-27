@@ -6,9 +6,14 @@ It is developed taking into consideration the needs of several retail sectors as
 
 This Wiki lays out in detail all the features of POS Awesome.
 
+***
+
 ![List View](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/listview.PNG)
 
 POS Awesome List view
+
+
+***
 
 **CONTENTS**
 * [Making Sales in POS Awesome](https://github.com/yrestom/POS-Awesome/wiki/Making-Sales-in-POS-Awesome)
