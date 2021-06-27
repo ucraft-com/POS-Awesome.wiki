@@ -8,7 +8,7 @@ At Point of Sale when you pick a Batch Item POS Awesome automatically expands th
 
 You pick a batch number and continue with the transaction
 
-Note that it is possible to automate the batch picking system. In POS Profile you can check the "Auto set batch" option. If this is checked POS Awesome will automatically chose the batch with the nearest expiry data at check out. This is automated and not within the control of the Cashier
+Note that it is possible to automate the batch picking system. In POS Profile you can check the **"Auto set batch"** option. If this is checked POS Awesome will automatically chose the batch with the nearest expiry data at check out. This is automated and not within the control of the Cashier.
 
 ### Batch based Pricing
 
@@ -27,4 +27,22 @@ An example is shown below
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/batch%20pricing%20show.PNG)
 
-Note that Batch based pricing will not work if the "Auto Set Batch" option is checked in the POS Profile
+Note that Batch based pricing will not work if the **"Auto Set Batch"** option is checked in the POS Profile
+
+Note that only available Batches will be available for sell at point of sale, batches with zero quantities and expired batches will not be available for picking at point of sale
+
+
+***
+**SERIAL NOS**
+
+Similar to Batch numbers, POS Awesome makes the use of the Serial numbering feature of ERPNext much easier at POS.
+
+Once an item with Serial number is dropped in the cart, the item is expanded just as with batch numbers. This is because POS Awesome expects you to choose a serial number.
+
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/serial%20numbers.PNG)
+
+Note that you can chose multiple serial numbers at once as shown below.
+POS Awesome will expect you to chose the same number of serial numbers as the number in the QTY field. If you are selling 3 units of the product then you must choose exactly 3 serial numbers.
+
+Only available serial numbers will be available to be chosen at Point of Sale
+
