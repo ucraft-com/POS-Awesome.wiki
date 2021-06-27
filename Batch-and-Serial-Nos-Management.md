@@ -1,7 +1,7 @@
 POS Awesome supports the Bach and Serial numbering features of ERPNext. It also makes it much easier to use.
 
 ***
-BATCH
+# BATCH
 At Point of Sale when you pick a Batch Item POS Awesome automatically expands the item in the shopping cart. This is because it knows you will have to pick the batch number.
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/batch.PNG)
