@@ -27,9 +27,9 @@ An example is shown below
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/batch%20pricing%20show.PNG)
 
-Note that Batch based pricing will not work if the **"Auto Set Batch"** option is checked in the POS Profile
+* Note that Batch based pricing will not work if the **"Auto Set Batch"** option is checked in the POS Profile
 
-Note that only available Batches will be available for sell at point of sale, batches with zero quantities and expired batches will not be available for picking at point of sale
+* Note that only available Batches will be available for sell at point of sale, batches with zero quantities and expired batches will not be available for picking at point of sale
 
 
 ***
@@ -41,8 +41,8 @@ Once an item with Serial number is dropped in the cart, the item is expanded jus
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/serial%20numbers.PNG)
 
-Note that you can chose multiple serial numbers at once as shown below.
-POS Awesome will expect you to chose the same number of serial numbers as the number in the QTY field. If you are selling 3 units of the product then you must choose exactly 3 serial numbers.
+* Note that you can chose multiple serial numbers at once as shown above.
+* POS Awesome will expect you to chose the same number of serial numbers as the number in the QTY field. If you are selling 3 units of the product then you must choose exactly 3 serial numbers.
 
 Only available serial numbers will be available to be chosen at Point of Sale
 
