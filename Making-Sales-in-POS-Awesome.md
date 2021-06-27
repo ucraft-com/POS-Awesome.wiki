@@ -47,6 +47,7 @@ Note that at any point in time you can view or change the customer details by cl
 
 The same Pop-up box comes up and you can view customer details as well as make updates where necessary. Any changes made (phone number, name etc) is immediately updated in the customer master.
 
+***
 **Scanning/Searching/Picking Items into the Shopping Cart**
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/search.PNG)
@@ -64,6 +65,8 @@ If you are selling 2 units of the item, you can simply scan the same item twice,
 You can change the quantity by typing in the actual quantity in the QTY column.
 If you have the permission, you can also change the rate and apply discounts. If you do not have the rights these fields will be greyed out
 You can remove the item totally from the cart by clicking on the trash icon
+
+***
 
 **Taking Payment**
 
