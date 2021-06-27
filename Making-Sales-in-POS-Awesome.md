@@ -1,9 +1,10 @@
 POS Awesome is designed to satisfy the needs of a wide variety of retail verticals. 
 
 To access this Point of Sale feature, go to the POS Awesome Module  as shown below
- 
-![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/starting.PNG)
 
+***
+![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/starting.PNG)
+***
 As a cashier you start your trading day by clicking on Retail Center. The following pop up box comes up
 
 ![](https://github.com/yrestom/POS-Awesome/blob/master/wiki_images/opening.png)
