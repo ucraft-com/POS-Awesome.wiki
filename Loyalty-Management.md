@@ -1,6 +1,6 @@
 ERPNext has a pretty effective Loyalty feature inbuilt. POS Awesome makes full use of this feature.
 
-In this short section we illustrate how this can be used in POS Awesome.
+In this short section we illustrate how Loyalty can be used in POS Awesome.
 
 Once the Loyalty Program is set up in ERPNext it is automatically available in POS Awesome
 
