@@ -19,7 +19,7 @@ The above appliers to any kind of template with an unlimited level of attributes
 
 For this to be effective the following options have to be checked at the POS Profile
 
-* Show Template Items - Show this to ensure that Item Template is shown, by default in ERPNext, templates are not shown at POS
+* Show Template Items - Show this to ensure that Item Template is shown. Normally in ERPNext templates are not shown at POS
 * Hide Variants - If this is checked, the variant items will not show at POS, only the template will show. Cashier will be able to access the variants by clicking on the template and choosing the relevant attribute options as explained above
 
 
